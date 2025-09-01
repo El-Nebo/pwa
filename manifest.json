@@ -2,59 +2,59 @@
     "name": "Teacher Grading System",
     "short_name": "GradingApp",
     "description": "A simple Progressive Web App for teachers to manage student grades",
-    "start_url": "/Test-PWA/index.html",
+    "start_url": "./index.html",
     "display": "standalone",
     "background_color": "#667eea",
     "theme_color": "#2196F3",
     "orientation": "portrait-primary",
-    "scope": "/Test-PWA/",
+    "scope": "./",
     "lang": "en",
     "categories": ["education", "productivity"],
     "icons": [
         {
-            "src": "icons/icon-72x72.png",
+            "src": "./icons/icon-72x72.png",
             "sizes": "72x72",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-96x96.png",
+            "src": "./icons/icon-96x96.png",
             "sizes": "96x96",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-128x128.png",
+            "src": "./icons/icon-128x128.png",
             "sizes": "128x128",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-144x144.png",
+            "src": "./icons/icon-144x144.png",
             "sizes": "144x144",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-152x152.png",
+            "src": "./icons/icon-152x152.png",
             "sizes": "152x152",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-192x192.png",
+            "src": "./icons/icon-192x192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-384x384.png",
+            "src": "./icons/icon-384x384.png",
             "sizes": "384x384",
             "type": "image/png",
             "purpose": "maskable any"
         },
         {
-            "src": "icons/icon-512x512.png",
+            "src": "./icons/icon-512x512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "maskable any"
@@ -62,14 +62,14 @@
     ],
     "screenshots": [
         {
-            "src": "screenshots/desktop.png",
+            "src": "./screenshots/desktop.png",
             "sizes": "1280x720",
             "type": "image/png",
             "form_factor": "wide",
             "label": "Desktop view of the grading system"
         },
         {
-            "src": "screenshots/mobile.png",
+            "src": "./screenshots/mobile.png",
             "sizes": "375x667",
             "type": "image/png",
             "form_factor": "narrow",
@@ -81,10 +81,10 @@
             "name": "Add Student",
             "short_name": "Add Student",
             "description": "Quick access to add a new student",
-            "url": "/#add-student",
+            "url": "./#add-student",
             "icons": [
                 {
-                    "src": "icons/icon-192x192.png",
+                    "src": "./icons/icon-192x192.png",
                     "sizes": "192x192"
                 }
             ]
@@ -93,14 +93,13 @@
             "name": "View Grades",
             "short_name": "Grades",
             "description": "View all student grades",
-            "url": "/#grades",
+            "url": "./#grades",
             "icons": [
                 {
-                    "src": "icons/icon-192x192.png",
+                    "src": "./icons/icon-192x192.png",
                     "sizes": "192x192"
                 }
             ]
         }
     ]
 }
-
